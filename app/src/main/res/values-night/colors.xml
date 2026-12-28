@@ -1,0 +1,25 @@
+<resources>
+    <color name="bg">#040E22</color>
+    <color name="surface">#0E1B33</color>
+    <color name="ink">#EAF0F8</color>
+    <color name="muted">#A4B2C8</color>
+    <color name="line">#24344F</color>
+    <color name="brand">#7BE04B</color>
+    <color name="on_brand">#06220A</color>
+    <color name="brand_soft">#17382A</color>
+    <color name="info">#8DBDE8</color>
+    <color name="warn">#F0B45C</color>
+    <color name="crit">#F59A90</color>
+    <color name="cat_image">#6FD04F</color>
+    <color name="cat_video">#6BA3E3</color>
+    <color name="cat_audio">#DFA44A</color>
+    <color name="cat_doc">#B48AD6</color>
+    <color name="cat_other">#E5836E</color>
+    <color name="cat_rest">#6B7C96</color>
+    <color name="focus_fill">#26EAF0F8</color>
+    <color name="glass">#A61A2A47</color>
+    <color name="glass_solid">#FF1A2A47</color>
+    <color name="glass_edge">#66EAF0F8</color>
+    <color name="glass_edge_low">#1FEAF0F8</color>
+    <color name="glass_pill">#2EEAF0F8</color>
+</resources>

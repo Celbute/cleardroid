@@ -1,0 +1,26 @@
+<resources>
+    <color name="bg">#F3F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#0B1730</color>
+    <color name="muted">#4C5A70</color>
+    <color name="line">#D3DBE6</color>
+    <color name="brand">#18702A</color>
+    <color name="on_brand">#FFFFFF</color>
+    <color name="brand_soft">#DAF1DC</color>
+    <color name="info">#1F5A8C</color>
+    <color name="warn">#8A5200</color>
+    <color name="crit">#A92C22</color>
+    <color name="cat_image">#2E9E3F</color>
+    <color name="cat_video">#2F6DB5</color>
+    <color name="cat_audio">#B5761A</color>
+    <color name="cat_doc">#8456A8</color>
+    <color name="cat_other">#C2563F</color>
+    <color name="cat_rest">#96A3B5</color>
+    <color name="focus_fill">#1F0B1730</color>
+    <!-- Menu flutuante: vidro com desfoque e, sem ele, opaco. -->
+    <color name="glass">#A6FFFFFF</color>
+    <color name="glass_solid">#FFFFFFFF</color>
+    <color name="glass_edge">#FFFFFFFF</color>
+    <color name="glass_edge_low">#33253A5C</color>
+    <color name="glass_pill">#1F0B1730</color>
+</resources>

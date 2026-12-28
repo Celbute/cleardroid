@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<br.com.cleardroid.ui.common.GlassLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:id="@+id/pages" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="80dp">
+        <include android:id="@+id/home" layout="@layout/page_home" />
+        <include android:id="@+id/clean" layout="@layout/page_tab" android:visibility="gone" />
+        <include android:id="@+id/files" layout="@layout/page_tab" android:visibility="gone" />
+        <include android:id="@+id/device" layout="@layout/page_tab" android:visibility="gone" />
+        <include android:id="@+id/more" layout="@layout/page_tab" android:visibility="gone" />
+    </FrameLayout>
+    <br.com.cleardroid.ui.common.TabBar android:id="@+id/tabs" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal" android:layout_marginTop="4dp" />
+</br.com.cleardroid.ui.common.GlassLayout>

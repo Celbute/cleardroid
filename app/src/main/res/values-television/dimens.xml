@@ -1,0 +1,7 @@
+<resources>
+    <!-- Margem que muitas TVs cortam nas bordas. -->
+    <dimen name="edge_h">40dp</dimen>
+    <dimen name="edge_v">20dp</dimen>
+    <dimen name="focus_pad">12dp</dimen>
+    <dimen name="page_end">24dp</dimen>
+</resources>

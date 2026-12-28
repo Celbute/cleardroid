@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ClearDroid</string>
+    <string name="scan_now">Analisar celular</string>
+    <string name="recommendations">Recomendações</string>
+    <string name="history">Histórico</string>
+    <string name="apps">Aplicativos</string>
+    <string name="settings">Configurações</string>
+    <string name="last_report">Ver último relatório</string>
+    <string name="cancel">Cancelar análise</string>
+    <string name="scan_readonly">A análise só lê informações. Nenhum arquivo é excluído.</string>
+    <string name="review">Revisar</string>
+    <string name="back">Voltar</string>
+    <string name="category">Categoria</string>
+    <string name="sort">Ordenar por</string>
+    <string name="storage">Armazenamento interno</string>
+    <string name="ram_title">Gerenciamento de RAM</string>
+    <string name="ram_analyze">Analisar memória</string>
+    <string name="ram_optimize">Otimizar memória</string>
+    <string name="ram_apps">Ver aplicativos</string>
+    <string name="range_live">Agora</string>
+    <string name="range_day">24 horas</string>
+    <string name="range_week">7 dias</string>
+    <string name="range_month">30 dias</string>
+    <string name="load_more">Mostrar mais</string>
+    <string name="tab_home">Início</string>
+    <string name="tab_clean">Limpar</string>
+    <string name="tab_files">Arquivos</string>
+    <string name="tab_device">Aparelho</string>
+    <string name="tab_more">Mais</string>
+    <string name="tip_dismiss">Não mostrar mais esta dica</string>
+</resources>

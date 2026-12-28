@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="edge_h">0dp</dimen>
+    <dimen name="edge_v">0dp</dimen>
+    <dimen name="focus_pad">0dp</dimen>
+    <!-- Espaço livre no fim das páginas, para nada ficar escondido atrás do menu flutuante. -->
+    <dimen name="page_end">104dp</dimen>
+</resources>

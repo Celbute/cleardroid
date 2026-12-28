@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:navigationIcon="@drawable/ic_back" app:navigationContentDescription="@string/back" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:baselineAligned="false">
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+    <ScrollView android:layout_width="300dp" android:layout_height="match_parent" android:layout_marginStart="24dp" android:focusable="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:id="@+id/bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:gravity="center_vertical" android:background="@color/surface" android:paddingHorizontal="16dp" android:paddingVertical="8dp">
+        <TextView android:id="@+id/total" android:textAppearance="@style/Text.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:accessibilityLiveRegion="polite" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/secondary" style="@style/Widget.Material3.Button.TextButton" android:visibility="gone"
+            android:text="@string/back" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/primary" android:text="@string/review" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/filters" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="16dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/filter" style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/sort" style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@+id/extra" style="@style/Widget.Material3.Button.TextButton" android:visibility="gone"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginStart="8dp" />
+    <TextView android:id="@+id/message" android:textAppearance="@style/Text.Muted" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp" android:paddingVertical="8dp" />
+    </LinearLayout>
+    </ScrollView>
+    </LinearLayout>
+</LinearLayout>
